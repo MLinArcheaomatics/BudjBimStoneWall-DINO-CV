@@ -32,7 +32,7 @@ We use two datasets derived from the Budj Bim Cultural Landscape in Victoria, Au
 ![BudjBimArea](figs/bba_dataset.png)
 *Spatial partitioning of the **BudjBimArea** dataset. Orange lines indicate annotated European historic dry-stone walls near Tae Rak (Lake Condah), Victoria, Australia. The number of data samples per area is as follows: Area 1 - 186, Area 2 - 1128, Area 3 - 1138, Area 4 - 1233, Area 5 - 1604, and Area 6 - 1813.*
 
-You can download the **BudjBimArea** dataset, which includes aerial imagery, DEM derivatives (MHS and VAT), and ground-truth annotations of stone wall locations, from the following [Download BudjBimArea dataset](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=sr8E2SfFeMYYvffMD13l1128304699&browser=true&filename=dataset.zip).
+You can download the **BudjBimArea** dataset, which includes aerial imagery, DEM derivatives (MHS and VAT), and ground-truth annotations of stone wall locations, from the following [Download BudjBimArea dataset](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=9xmLRc96ZP1zXV2JcWv81128347962&browser=true&filename=dataset.zip).
 
 ## Pretrained Models
 
@@ -121,9 +121,9 @@ python3 main_eval.py --cfg cfg/dino_cv_vitsmall16_budjbim_siamese.yaml --path sa
 
 | Method   | Backbone        | Params | F1 Score | mIoU   | Download               |
 |----------|----------------|--------|----------|--------|-------------------------|
-| DINO-CV  | ResNet-50      | 46M    | 81.2%    | 68.3%  | [model ckpt](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=bAswFj6QlfuFQsZstDts1128304703&browser=true&filename=ft_rn50.zip)    |
-| DINO-CV  | ViT-S/16       | 42M    | 80.1%    | 66.8%  | [model ckpt](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=xluIaHuUHRL3F8xaMDbZ1128304707&browser=true&filename=ft_vitsmall16.zip)  |
-| DINO-CV  | WideResNet-50-2| 138M   | 81.4%    | 68.6%  | [model ckpt](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=xYmo5kq3w93cPdFPgBL51128304705&browser=true&filename=ft_wrn50.zip)    |
+| DINO-CV  | ResNet-50      | 46M    | 81.2%    | 68.3%  | [model ckpt](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=3x73O4M2pNTx36HxAkLG1128347968&browser=true&filename=ft_rn50.zip)    |
+| DINO-CV  | ViT-S/16       | 42M    | 80.1%    | 66.8%  | [model ckpt](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=ne93VuvM4BiBwAFFsBl91128347966&browser=true&filename=ft_vitsmall16.zip)  |
+| DINO-CV  | WideResNet-50-2| 138M   | 81.4%    | 68.6%  | [model ckpt](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=nNTjU8kbmAhMz3BfYGHY1128347964&browser=true&filename=ft_wrn50.zip)    |
 
 ![ResNet50 Results](figs/rn50_preds.png)  
 *Qualitative results of the ResNet50 backbone fine-tuned via DINO-CV, compared to other methods.*
