@@ -73,7 +73,7 @@ Run the following command lines to pre-train model backbones using DINO-CV. You 
  --num_workers 8
 ```
 
-You can download the pretrained backbones of **ResNet50**, **WideResNet50**, and **ViT-Small-16** trained with DINO-CV on data view of MHS and VAT from the following [Download pretrained backbones](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=GtgfZ4mqUxVNU3QsnIzP1128304701&browser=true&filename=pretrained_weights.zip).
+You can download the pretrained backbones of **ResNet50**, **WideResNet50**, and **ViT-Small-16** trained with DINO-CV on data view of MHS and VAT from the following [Download pretrained backbones](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=6r441br9xkkr8zuaDIVk1128347970&browser=true&filename=pretrained_weights.zip).
 
 ## Supervised Models via Fine-tuning
 
